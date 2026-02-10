@@ -7,10 +7,10 @@ import pandas as pd
 # =========================
 # CONFIG
 # =========================
-INPUT_DIR = r"C:\Users\f75692\OneDrive - BNP Paribas\ETO-CL - Cierre-COP\Cierre\MV\CARTOLA\CARTOLA\TXT\01-2026"
+INPUT_DIR = r""
 INPUT_FILE = "TABLA_TXT_RESPALDO_ENERO26.xlsx"
 
-OUTPUT_DIR = r"C:\Users\f75692\OneDrive - BNP Paribas\ETO-CL - Cierre-COP\Cierre\MV\CARTOLA\CARTOLA\TXT\01-2026\TXT"
+OUTPUT_DIR = r""
 
 PREFIX = "Archivo_Prefacturacion_"
 
